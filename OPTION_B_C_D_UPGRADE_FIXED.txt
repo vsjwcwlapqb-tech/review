@@ -1,0 +1,31 @@
+GharSewa B/C/D Corrected Upgrade
+
+This build keeps the existing app and adds a real connected Upgrade Hub plus improved web admin review tools.
+
+Files added/changed:
+- index.html now loads portal-upgrade.js after app.js.
+- portal-upgrade.js adds connected Customer, Worker and Admin tools.
+- admin.html now reads worker document/portfolio data and can approve/reject documents.
+
+Customer upgrades:
+- Post Requirement with image upload saved to g8_requirements.
+- Favorite worker list saved to g8_customer_favorites.
+- Nearby/approved workers panel from approved worker applications.
+
+Worker upgrades:
+- Availability saved to g8_worker_availability.
+- Emergency availability toggle.
+- Verification documents saved to g8_worker_documents.
+- Portfolio gallery saved to g8_worker_portfolio.
+- Earnings calculated from bookings assigned to the worker.
+
+Admin upgrades:
+- Web admin reads real localStorage data.
+- Worker approval/rejection.
+- Worker document review.
+- Requirement moderation.
+- Booking status control.
+- Customer ban/unban.
+
+Important:
+This is still a static frontend app. Since it uses localStorage, admin and app data sync only in the same browser/domain. For true cross-device control, the next step is backend database integration.

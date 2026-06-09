@@ -1,0 +1,25 @@
+GharSewa Upgrade: Option B + C + D
+
+Option B - Admin Panel Upgrade
+- Added Business Control Center card on admin dashboard.
+- Added quick action buttons: Manage Users, Verify Workers, Track Requirements.
+- Added user management summary cards for Customers, Workers, and Banned users.
+- Existing web admin panel admin.html is kept.
+
+Option C - Customer Portal Upgrade
+- Added improved home quick action panel.
+- Added quick cards: Post Issue, Top Rated, Fast Help.
+- Added Find Worker button.
+- Added Post Requirement shortcut to My Space requirement posting.
+- Existing booking, chat, requirement, rental, alert, and dashboard flow is kept.
+
+Option D - Worker Portal Upgrade
+- Added worker home shortcut panel.
+- Added quick actions: Find Customer Jobs, View Earnings, Availability, Verification.
+- Upgraded worker tools from basic document upload to Verification & Portfolio.
+- Added verification status cards: Identity, Police Check, Skill Proof, Portfolio.
+- Existing bookings, accept/decline/start/complete, earnings, subscription, schedule, reviews, and chat are kept.
+
+Admin web panel:
+Open admin.html
+Code: ADMIN123
